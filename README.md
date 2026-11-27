@@ -2,6 +2,8 @@
 
 **Find the best clips in your streams, right on your phone.**
 
+> **Studio Obsidian is free.** This page is the only official download. If you paid for it, you were scammed: please report the seller. Selling or re-uploading the app is not allowed (see [LICENSE](LICENSE.md)).
+
 Pick a stream or any video. Studio Obsidian listens to it on your phone, finds the moments worth posting and turns them into ready-to-post Shorts: Cam Split (facecam over gameplay), word-by-word captions, a title, and your watermark. Save them to your gallery or open them in CapCut, Edits or VN.
 
 - Works offline. Your videos never leave your phone.
@@ -42,3 +44,7 @@ Needs Android 8 or newer on a 64-bit phone (about 2018 or later).
 Studio Obsidian is free. If it saves you time, you can leave a tip from the **About (ⓘ)** page in the app, where you can scan the Ko-fi or InstaPay QR.
 
 Made by **MCore**.
+
+## Licence
+
+Free to use, not for sale. See [LICENSE.md](LICENSE.md).
